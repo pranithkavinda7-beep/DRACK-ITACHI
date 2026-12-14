@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0d">
+  <title>DRACK-ITACHI | Control Center</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="/">
+        <span class="brand-mark">D</span>
+        <span><b>DRACK-ITACHI</b><small>BOT CONTROL CENTER</small></span>
+      </a>
+      <span class="secure-label"><i></i> PRIVATE CONSOLE</span>
+    </header>
+
+    <section id="loginView" class="login-layout">
+      <div class="intro">
+        <p class="eyebrow">SYSTEM ACCESS / 001</p>
+        <h1>Control your<br><span>bot universe.</span></h1>
+        <p class="muted">A unified workspace for DRACK-ITACHI and OCHOVOID bot engines.</p>
+        <div class="feature-line"><span>01</span> Hosting management</div>
+        <div class="feature-line"><span>02</span> Engine monitoring</div>
+        <div class="feature-line"><span>03</span> Logs and configuration</div>
+      </div>
+      <form id="loginForm" class="panel login-card">
+        <div class="panel-kicker">AUTHENTICATION</div>
+        <h2>Admin Login</h2>
+        <p class="muted small">Sign in to access the private dashboard.</p>
+        <label for="username">Username</label>
+        <input id="username" name="username" autocomplete="username" required value="admin">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+        <button type="submit" class="primary">ACCESS DASHBOARD <span>↗</span></button>
+        <p id="loginError" class="error" role="alert"></p>
+        <p class="tiny muted">Credentials are configured on your Node.js host, not in this page.</p>
+      </form>
+    </section>
+
+    <section id="dashboardView" class="hidden">
+      <div class="welcome-row">
+        <div><p class="eyebrow">OVERVIEW / LIVE</p><h1>System <span>Overview</span></h1></div>
+        <button id="logoutButton" class="ghost">Sign out ↗</button>
+      </div>
+      <div class="stats">
+        <article class="panel stat"><span class="muted">PANEL STATUS</span><strong><i class="green-dot"></i> ONLINE</strong><small>Node.js server responding</small></article>
+        <article class="panel stat"><span class="muted">BOT ENGINES</span><strong>02</strong><small>Registered engines</small></article>
+        <article class="panel stat"><span class="muted">CONTROL MODE</span><strong>LOCKED</strong><small>Integration pending audit</small></article>
+      </div>
+      <div class="section-heading"><div><p class="eyebrow">ENGINE REGISTRY</p><h2>Bot Instances</h2></div><span class="tag">PHASE 01</span></div>
+      <div id="engineList" class="engine-grid"></div>
+      <div class="panel notice">
+        <b>Controls are not enabled yet.</b>
+        <p class="muted">The original bot source files must be reviewed and integrated before Start / Stop / Restart controls are activated. This prevents unverified code from running on your hosting account.</p>
+      </div>
+      <footer>DRACK-ITACHI <span>•</span> CONTROL CENTER <span>•</span> v0.1.0</footer>
+    </section>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>
